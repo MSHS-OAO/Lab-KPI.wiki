@@ -1,1 +1,1 @@
-Welcome to the Lab-KPI wiki!
+Welcome to Lab KPI Docs! This documentation explains the nuts and bolts of Lab project.
