@@ -7,7 +7,7 @@ Welcome to Lab KPI Docs! This documentation explains the nuts and bolts of Lab p
 | [ED Troponin Report](https://github.com/MSHS-OAO/Lab-KPI/wiki/Weekly-ED-Troponin-Report)                    | Weekly      | Reports Tropnin metrics from ED across the system                                  |
 | [Capacity Management Report](https://github.com/MSHS-OAO/Lab-KPI/wiki/Monthly-Capacity-Management-Reports)  | Monthly     | Monthly report for Capacity Management meeting                                     | 
 
-##### OAO Team Members (Timeline):
+#### OAO Team Members (Timeline):
 ######  Inception - 09/2022
 - @kateenevin
 - @asalaerekat
@@ -15,7 +15,19 @@ Welcome to Lab KPI Docs! This documentation explains the nuts and bolts of Lab p
 - @tommandru
 - @armando-v 
 
-##### External Members and Consultants:
+#### External Members and Consultants:
 - Adhimoolam Dayanandan
+
+
+#### Raw Data for Reporting:
+
+
+#### Raw Data Storage:
+
+
+#### Data Processing:
+
+
+#### Processed Data Storage:
 
 In order to enable the report
