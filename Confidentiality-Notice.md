@@ -1,1 +1,0 @@
-This is Privileged and Confidential Performance Improvement Correspondence in accordance with New York State Public Health Law 2805 j through m; & New York State Education Law 6527; and Federal Law 109-41.
