@@ -32,7 +32,12 @@ Each of the data above come from different Laboratiry Information Systems.
 
 ### Raw Data Storage:
 
+All the file and data related to Lab KPI project are located at:
+
 **Lab KPI Folder** : ``` J:\deans\Presidents\HSPI-PM\Operations Analytics and Optimization\Projects\Service Lines\Lab KPI```
+
+With in the the above folder the raw data is stored in following locations:
+
 
 
 ### Data Processing:
