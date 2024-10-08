@@ -20,6 +20,14 @@ Welcome to Lab KPI Docs! This documentation explains the nuts and bolts of Lab p
 
 
 ### Raw Data for Reporting:
+In order to enable the reporting and cater to different groups. The team receives five data dumps daily:
+- 	Daily SCC clinical pathology report (DocXXXXXX.xlsx)
+-   Daily Sunquest clinical pathology report (KPI_Daily_TAT_Report_Updated.xls)
+-   Daily Cytology backlog report (KPI REPORT – CYTOLOGY PENDING CASES.xls)
+-   Daily Powerpath signed cases report (KPI REPORT – RAW DATA V4_V2.xls)
+-   Daily Epic Pathology resulted orders report (MSHS Pathology Orders Resulted – Yesterday)
+
+Each of the data above come from different Laboratiry Information Systems. There's has been proposal that all pathology labs will be stored in SCC going going forward.
 
 
 ### Raw Data Storage:
@@ -30,4 +38,3 @@ Welcome to Lab KPI Docs! This documentation explains the nuts and bolts of Lab p
 
 ### Processed Data Storage:
 
-In order to enable the report
