@@ -9,8 +9,8 @@ Welcome to Lab KPI Docs! This documentation explains the nuts and bolts of Lab p
 
 ##### OAO Team Members (Timeline):
 ######  Inception - 09/2022
-- @Kate
-- @Asala
+- @kateenevin
+- @asalaerekat
 ###### 09/2022 - Present
 - @tommandru
 - @armando-v 
