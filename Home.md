@@ -27,7 +27,7 @@ In order to enable the reporting and cater to different groups. The team receive
 -   Daily Powerpath signed cases report (KPI REPORT – RAW DATA V4_V2.xls)
 -   Daily Epic Pathology resulted orders report (MSHS Pathology Orders Resulted – Yesterday)
 
-Each of the data above come from different Laboratiry Information Systems. There's has been proposal that all pathology labs will be stored in SCC going going forward.
+Each of the data above come from different Laboratiry Information Systems.
 
 
 ### Raw Data Storage:
