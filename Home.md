@@ -19,15 +19,15 @@ Welcome to Lab KPI Docs! This documentation explains the nuts and bolts of Lab p
 - Adhimoolam Dayanandan
 
 
-#### Raw Data for Reporting:
+### Raw Data for Reporting:
 
 
-#### Raw Data Storage:
+### Raw Data Storage:
 
 
-#### Data Processing:
+### Data Processing:
 
 
-#### Processed Data Storage:
+### Processed Data Storage:
 
 In order to enable the report
