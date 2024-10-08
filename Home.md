@@ -6,3 +6,12 @@ Welcome to Lab KPI Docs! This documentation explains the nuts and bolts of Lab p
 | Final Report                                                                                                | Daily       | Reports the feedback from System daily huddles                                     |
 | [ED Troponin Report](https://github.com/MSHS-OAO/Lab-KPI/wiki/Weekly-ED-Troponin-Report)                    | Weekly      | Reports Tropnin metrics from ED across the system                                  |
 | [Capacity Management Report](https://github.com/MSHS-OAO/Lab-KPI/wiki/Monthly-Capacity-Management-Reports)  | Monthly     | Monthly report for Capacity Management meeting                                     | 
+
+##### OAO Team Members:
+- @tommandru
+- @armando-v 
+
+##### External Member and Consultants:
+- Adhimoolam Dayanandan
+
+In order to enable the report
