@@ -1,4 +1,11 @@
 ## Daily Report Process
+```mermaid
+  graph LR;
+      A--oB;
+      A-->C;
+      B-->D;
+      C-->D;
+```
 
 ## Weekly Report Process
 
@@ -7,12 +14,3 @@
 
 
 ## Database Schema
-
-
-```mermaid
-  graph TD;
-      A--oB;
-      A-->C;
-      B-->D;
-      C-->D;
-```
