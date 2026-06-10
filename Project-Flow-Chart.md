@@ -24,21 +24,31 @@
 ## Weekly Data Migration
 ```mermaid
   graph LR;
-       R([Receive Data in E-Mail]) --> A
-       R --> B
-      subgraph Manual Process
-          A@{ shape: doc, label: "SCC Data", animation: true} --> E@{shape: bow-rect, label: "Shared Drive"}
-          B@{ shape: doc, label: "Power Path Data"} --> E
-      end
-      subgraph Automated Reporting
-          E --> F@{ shape: diam, label: "All Files for  Present?"}
-          F -->|Yes| G@{ shape: rect, label: "Process Data"}
-          G --> H@{ shape: rect, label: "Visualize Data"}
-          H --> I@{ shape: doc, label: "Prelim Report : <br> Lab KPI Prelim Dashboard MM-DD-YY.html"}
-          I --> J@{shape: bow-rect, label: "Shared Drive"}
-          F -->|No| K@{ shape: doc, label: "Empty Prelim Report : <br> Lab KPI Prelim Dashboard MM-DD-YY.html"} -->J
+      subgraph R Script
+          E@{shape : stadium, label: "Start"} --> F@{ shape: rect, label: "Get list of all files the SCC and Power Path Data"}
+          F --> G@{ shape: rect, label: "Process Data using mapping tables"}
+          G -->|SCC| H@{ shape: cyl, label: "LAB_KPI_PREPROCESSED_DAILY"}
+          G -->|Power Path| M@{ shape: cyl, label: "LAB_KPI_POWERPATH_CYTO_BIOPSY"}
+          H --> J@{shape: rect, label: "Check and report files for missing days"}
+          M --> J@{shape: rect, label: "Check and report files for missing days"}
           J --> L@{shape : stadium, label: "E-mail Report"}
-      end
+     end
+    subgraph Oracle
+          H --> O@{ shape: cyl, label: "LAB_KPI_CP_DAILY_VIEW"}
+          H --> P@{ shape: cyl, label: "LAB_KPI_CP_WEEKLY_VIEW"}
+          H --> Q@{ shape: cyl, label: "LAB_KPI_CP_MONTHLY_VIEW"}
+          H --> R@{ shape: cyl, label: "DTP_SYSTEM_SCORECARD_LAB_KPI_METRICS"}
+          H --> S@{ shape: cyl, label: "BSC_LAB_KPI_METRICS"}
+          H ==> T@{ shape: cyl, label: "BSC_LAB_KPI_SYSTEM_METRICS"}
+          M ==>T
+    end
+    style O stroke:#f66
+    style P stroke:#f66
+    style Q stroke:#f66
+    style R stroke:#f66
+    style S stroke:#f66
+    style T stroke:#f66
+
 
 ```
 
