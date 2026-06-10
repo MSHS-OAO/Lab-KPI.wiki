@@ -29,8 +29,8 @@
           F --> G@{ shape: rect, label: "Process Data using mapping tables"}
           G -->|SCC| H@{ shape: cyl, label: "LAB_KPI_PREPROCESSED_DAILY"}
           G -->|Power Path| M@{ shape: cyl, label: "LAB_KPI_POWERPATH_CYTO_BIOPSY"}
-          H --> J@{shape: rect, label: "Check and report files for missing days"}
-          M --> J@{shape: rect, label: "Check and report files for missing days"}
+          H --> J@{shape: rect, label: "Check and report/files for missing days"}
+          M --> J@{shape: rect, label: "Check and report/files for missing days"}
           J --> L@{shape : stadium, label: "E-mail Report"}
      end
     subgraph Oracle
