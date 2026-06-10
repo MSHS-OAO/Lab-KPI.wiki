@@ -42,12 +42,12 @@
           H ==> T@{ shape: cyl, label: "BSC_LAB_KPI_SYSTEM_METRICS"}
           M ==>T
     end
-    style O stroke:#f66
-    style P stroke:#f66
-    style Q stroke:#f66
-    style R stroke:#f66
-    style S stroke:#f66
-    style T stroke:#f66
+    style O fill:#d3d3d3,stroke:#f66
+    style P fill:#d3d3d3,stroke:#f66
+    style Q fill:#d3d3d3,stroke:#f66
+    style R fill:#d3d3d3,stroke:#f66
+    style S fill:#d3d3d3,stroke:#f66
+    style T fill:#d3d3d3,stroke:#f66
 
 
 ```
