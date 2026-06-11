@@ -50,7 +50,10 @@
     style Q fill:#d3d3d3,stroke:#f66
     style R fill:#d3d3d3,stroke:#f66
     style S fill:#d3d3d3,stroke:#f66
+    style H fill:#d3d3d3,stroke:#f66
+    style M fill:#d3d3d3,stroke:#f66
     style T fill:#d3d3d3,stroke:#f66
+
 
 
 ```
